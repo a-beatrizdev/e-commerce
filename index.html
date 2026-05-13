@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mundo Invertido Store</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- TÍTULO -->
+    <h1>MUNDO INVERTIDO</h1>
+
+    <h2>🩸 LOJÃO STRANGER THINGS 🩸</h2>
+
+
+
+    <!-- CONTAINER -->
+    <div class="container">
+
+
+
+        <!-- PRODUTOS -->
+        <div class="produtos" id="produtos">
+
+        </div>
+
+
+
+        <!-- CARRINHO -->
+        <div class="carrinho">
+
+            <h3>🛒 SEU CARRINHO</h3>
+
+
+
+            <!-- LISTA -->
+            <div id="listaCarrinho"></div>
+
+
+
+            <!-- TOTAL -->
+            <div class="total" id="total">
+
+                Total: R$ 0
+
+            </div>
+
+
+
+            <!-- BOTÕES -->
+            <div class="area-botoes">
+
+
+
+                <!-- BOTÃO PORTAL -->
+                <button class="btn-explorar" onclick="abrirPortal()">
+
+                    🔴 ABRIR O PORTAL
+
+                </button>
+
+
+
+                <!-- BOTÃO PAGAR -->
+                <button class="btn-pagar" onclick="
+                        loja.carrinho.pagar()
+                    ">
+
+                    PAGAR AGORA
+
+                </button>
+
+            </div>
+
+
+
+            <!-- MENSAGEM -->
+            <p id="mensagem"></p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- SCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,639 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+}
+
+
+
+/* =========================
+   BODY
+========================= */
+
+body {
+
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7),
+      rgba(0, 0, 0, 0.9)),
+
+    url("img/fundo.jpeg");
+
+  background-size: cover;
+
+  background-position: center;
+
+  min-height: 100vh;
+
+  padding: 30px;
+
+  font-family: Arial, sans-serif;
+
+  color: white;
+}
+
+
+
+/* =========================
+   TÍTULOS
+========================= */
+
+h1 {
+
+  text-align: center;
+
+  font-size: 90px;
+
+  color: transparent;
+
+  -webkit-text-stroke: 2px red;
+
+  font-family: 'Cinzel', serif;
+
+  text-shadow:
+    0 0 10px red,
+    0 0 20px crimson,
+    0 0 40px red;
+
+  animation: brilho 2s infinite alternate;
+}
+
+
+
+h2 {
+
+  text-align: center;
+
+  margin-bottom: 40px;
+
+  letter-spacing: 8px;
+
+  color: #ddd;
+
+  text-shadow:
+    0 0 10px red;
+}
+
+
+
+/* ANIMAÇÃO */
+
+@keyframes brilho {
+
+  from {
+
+    text-shadow:
+      0 0 10px red,
+      0 0 20px crimson;
+  }
+
+  to {
+
+    text-shadow:
+      0 0 20px red,
+      0 0 50px crimson,
+      0 0 80px red;
+  }
+}
+
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container {
+
+  display: flex;
+
+  gap: 30px;
+
+  align-items: flex-start;
+}
+
+
+
+/* =========================
+   PRODUTOS
+========================= */
+
+.produtos {
+
+  flex: 3;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 25px;
+
+  transition: 0.4s;
+}
+
+
+
+/* =========================
+   CARD
+========================= */
+
+.card {
+
+  background:
+    rgba(0, 0, 0, 0.75);
+
+  border:
+    2px solid crimson;
+
+  border-radius: 20px;
+
+  padding: 20px;
+
+  transition: 0.5s;
+
+  box-shadow:
+    0 0 20px crimson;
+}
+
+
+
+/* HOVER CARD */
+
+.card:hover {
+
+  transform:
+    translateY(-10px) scale(1.04);
+
+  box-shadow:
+    0 0 20px red,
+    0 0 50px crimson;
+}
+
+
+
+/* =========================
+   IMAGEM
+========================= */
+
+.card img {
+
+  width: 100%;
+
+  height: 240px;
+
+  object-fit: cover;
+
+  border-radius: 15px;
+
+  border: 2px solid red;
+
+  transition: 0.5s;
+}
+
+
+
+/* HOVER IMAGEM */
+
+.card img:hover {
+
+  transform: scale(1.05);
+}
+
+
+
+/* =========================
+   NOME
+========================= */
+
+.card h3 {
+
+  margin-top: 15px;
+
+  color: #ff4d4d;
+
+  font-size: 28px;
+
+  text-shadow:
+    0 0 10px red;
+}
+
+
+
+/* =========================
+   DESCRIÇÃO
+========================= */
+
+.descricao {
+
+  margin-top: 10px;
+
+  color: #ddd;
+
+  font-size: 16px;
+
+  line-height: 22px;
+}
+
+
+
+/* =========================
+   PREÇO
+========================= */
+
+.card p {
+
+  margin: 15px 0;
+
+  font-size: 24px;
+
+  color: white;
+}
+
+
+
+/* =========================
+   ÁREA DOS BOTÕES CARD
+========================= */
+
+.botoes-card {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+  margin-top: 15px;
+}
+
+
+
+/* =========================
+   BOTÃO COMPRAR
+========================= */
+
+.btn-card-comprar {
+
+  background:
+    linear-gradient(45deg,
+      #7a0000,
+      crimson);
+
+  border: none;
+
+  padding: 14px;
+
+  border-radius: 12px;
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.4s;
+
+  box-shadow:
+    0 0 10px crimson;
+}
+
+
+
+/* HOVER */
+
+.btn-card-comprar:hover {
+
+  transform:
+    translateY(-5px) scale(1.03);
+
+  box-shadow:
+    0 0 20px red,
+    0 0 40px crimson;
+}
+
+
+
+/* =========================
+   BOTÃO CARRINHO
+========================= */
+
+.btn-card-carrinho {
+
+  background:
+    linear-gradient(45deg,
+      #111,
+      #333);
+
+  border:
+    2px solid crimson;
+
+  padding: 14px;
+
+  border-radius: 12px;
+
+  color: white;
+
+  font-size: 15px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.4s;
+}
+
+
+
+/* HOVER */
+
+.btn-card-carrinho:hover {
+
+  transform:
+    translateY(-5px) scale(1.03);
+
+  background:
+    linear-gradient(45deg,
+      crimson,
+      red);
+
+  box-shadow:
+    0 0 20px red;
+}
+
+
+
+/* =========================
+   CARRINHO
+========================= */
+
+.carrinho {
+
+  flex: 1;
+
+  background:
+    rgba(0, 0, 0, 0.85);
+
+  border:
+    2px solid crimson;
+
+  border-radius: 20px;
+
+  padding: 25px;
+
+  box-shadow:
+    0 0 20px crimson;
+}
+
+
+
+/* TÍTULO */
+
+.carrinho h3 {
+
+  margin-bottom: 25px;
+
+  color: #ff4d4d;
+
+  font-size: 28px;
+
+  text-shadow:
+    0 0 10px red;
+}
+
+
+
+/* ITEM */
+
+.item-carrinho {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 12px;
+
+  margin-bottom: 15px;
+
+  border-bottom:
+    1px solid #444;
+}
+
+
+
+/* TEXTO */
+
+.item-carrinho h4 {
+
+  color: white;
+}
+
+
+
+.item-carrinho p {
+
+  color: #ff4d4d;
+}
+
+
+
+/* REMOVER */
+
+.remover {
+
+  width: 35px;
+
+  height: 35px;
+
+  border-radius: 50%;
+
+  border: none;
+
+  background: crimson;
+
+  color: white;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+
+
+/* HOVER */
+
+.remover:hover {
+
+  transform: scale(1.2);
+
+  background: red;
+
+  box-shadow:
+    0 0 15px red;
+}
+
+
+
+/* TOTAL */
+
+.total {
+
+  margin-top: 20px;
+
+  font-size: 30px;
+
+  font-weight: bold;
+
+  color: #ff4d4d;
+
+  text-shadow:
+    0 0 10px red;
+}
+
+
+
+/* BOTÕES */
+
+.area-botoes {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+
+  margin-top: 30px;
+}
+
+
+
+/* BOTÃO PORTAL */
+
+.btn-explorar {
+
+  background:
+    linear-gradient(45deg,
+      #5c0000,
+      crimson);
+
+  padding: 16px;
+
+  border: 2px solid red;
+
+  border-radius: 14px;
+
+  color: white;
+
+  font-size: 18px;
+
+  font-weight: bold;
+
+  letter-spacing: 2px;
+
+  cursor: pointer;
+
+  transition: 0.4s;
+
+  box-shadow:
+    0 0 15px crimson;
+}
+
+
+
+/* HOVER */
+
+.btn-explorar:hover {
+
+  transform:
+    translateY(-5px) scale(1.03);
+
+  box-shadow:
+    0 0 20px red,
+    0 0 40px crimson;
+}
+
+
+
+/* BOTÃO PAGAR */
+
+.btn-pagar {
+
+  background: darkgreen;
+
+  padding: 16px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  color: white;
+
+  font-size: 18px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.4s;
+}
+
+
+
+/* HOVER */
+
+.btn-pagar:hover {
+
+  transform:
+    translateY(-5px) scale(1.03);
+
+  box-shadow:
+    0 0 20px lime;
+}
+
+
+
+/* MENSAGEM */
+
+#mensagem {
+
+  margin-top: 25px;
+
+  text-align: center;
+
+  font-size: 22px;
+
+  color: #00ff88;
+
+  text-shadow:
+    0 0 15px lime;
+
+  animation: pulse 1s infinite alternate;
+}
+
+
+
+/* ANIMAÇÃO */
+
+@keyframes pulse {
+
+  from {
+
+    transform: scale(1);
+  }
+
+  to {
+
+    transform: scale(1.03);
+  }
+}
